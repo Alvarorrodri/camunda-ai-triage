@@ -1,0 +1,66 @@
+{
+  "components": [
+    {
+      "label": "Solicitud del cliente",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_1wk5htd",
+        "columns": null
+      },
+      "id": "Field_18w2zos",
+      "key": "texto",
+      "readonly": true
+    },
+    {
+      "label": "Categoria (IA)",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_11mzrud",
+        "columns": null
+      },
+      "id": "Field_1d2fmzo",
+      "key": "categoria",
+      "readonly": true
+    },
+    {
+      "label": "Urgencia (IA)",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1s8sqof",
+        "columns": null
+      },
+      "id": "Field_0xh6ssm",
+      "key": "urgencia",
+      "readonly": true
+    },
+    {
+      "label": "¿Atendida?",
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_0deail4",
+        "columns": null
+      },
+      "id": "Field_041srm6",
+      "key": "aprobado"
+    },
+    {
+      "label": "Comentario del revisor",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_0tou7k4",
+        "columns": null
+      },
+      "id": "Field_1k8cvhl",
+      "key": "comentario"
+    }
+  ],
+  "type": "default",
+  "id": "form-revision",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.10.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.54.0"
+  },
+  "schemaVersion": 19
+}

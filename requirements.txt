@@ -1,0 +1,2 @@
+camunda-orchestration-sdk>=10,<11
+httpx
