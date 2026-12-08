@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="https://www.omg.org/spec/DMN/20191111/MODEL/" xmlns:dmndi="https://www.omg.org/spec/DMN/20191111/DMNDI/" xmlns:dc="http://www.omg.org/spec/DMN/20180521/DC/" xmlns:modeler="http://camunda.org/schema/modeler/1.0" id="Definitions_0vc0w38" name="DRD" namespace="http://camunda.org/schema/1.0/dmn" exporter="Camunda Modeler" exporterVersion="5.54.0" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.10.0">
+  <decision id="decidir-revision" name="Decidir revisión">
+    <variable id="Variable_1" name="Decidir revisión" typeRef="Any" />
+    <decisionTable id="DecisionTable_0jmr7ol" hitPolicy="FIRST">
+      <input id="Input_1">
+        <inputExpression id="InputExpression_1" typeRef="string">
+          <text>categoria</text>
+        </inputExpression>
+      </input>
+      <input id="InputClause_0ab7olr">
+        <inputExpression id="LiteralExpression_1j877zr" typeRef="string">
+          <text>urgencia</text>
+        </inputExpression>
+      </input>
+      <output id="Output_1" name="necesita_revision" typeRef="boolean" />
+      <output id="OutputClause_1otwp88" name="motivo" typeRef="string" />
+      <rule id="DecisionRule_1d4ebxa">
+        <inputEntry id="UnaryTests_0so9n1s">
+          <text></text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1pxg9vx">
+          <text>"alta"</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1l2y7cl">
+          <text>true</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1o08q43">
+          <text>"Urgencia alta"</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1q2z1tb">
+        <inputEntry id="UnaryTests_0lvuca2">
+          <text>"queja"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_00j0n8b">
+          <text></text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0x9eno8">
+          <text>true</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0eldr5y">
+          <text>"Queja de cliente"</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1n65q4w">
+        <inputEntry id="UnaryTests_1bb2mt5">
+          <text></text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0a1f0rk">
+          <text></text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1yjku6v">
+          <text>false</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0rdg6oh">
+          <text>"Gestión automática"</text>
+        </outputEntry>
+      </rule>
+    </decisionTable>
+  </decision>
+  <dmndi:DMNDI>
+    <dmndi:DMNDiagram>
+      <dmndi:DMNShape id="Decision_1599a6g_di" dmnElementRef="decidir-revision">
+        <dc:Bounds height="80" width="180" x="160" y="100" />
+      </dmndi:DMNShape>
+    </dmndi:DMNDiagram>
+  </dmndi:DMNDI>
+</definitions>

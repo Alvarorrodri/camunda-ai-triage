@@ -1,0 +1,90 @@
+{
+  "components": [
+    {
+      "text": "### ⚠️ Escalado: nadie la revisó en el plazo\nMotivo de revisión: **{{decision.motivo}}**",
+      "type": "text",
+      "layout": {
+        "row": "Row_19zpgnm",
+        "columns": null
+      },
+      "id": "Field_0a1kflu",
+      "properties": {}
+    },
+    {
+      "label": "Solictud del cliente",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_109f67x",
+        "columns": null
+      },
+      "id": "Field_0jfzgi7",
+      "key": "texto",
+      "readonly": true
+    },
+    {
+      "label": "Categoria (IA)",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1ng9702",
+        "columns": null
+      },
+      "id": "Field_13lkfii",
+      "key": "categoria",
+      "readonly": true
+    },
+    {
+      "label": "Urgencia (IA)",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_00s90df",
+        "columns": null
+      },
+      "id": "Field_0c531so",
+      "key": "urgencia",
+      "readonly": true
+    },
+    {
+      "label": "Acción tomada",
+      "values": [
+        {
+          "label": "Resuelta por el responsable",
+          "value": "resuelta"
+        },
+        {
+          "label": "Reasignada a otro revisor",
+          "value": "reasignada"
+        },
+        {
+          "label": "Contactado el cliente",
+          "value": "contactado"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_12ibpu3",
+        "columns": null
+      },
+      "id": "Field_0pt8vhr",
+      "key": "accion_responsable"
+    },
+    {
+      "label": "Comentario del responsable",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_1igeshs",
+        "columns": null
+      },
+      "id": "Field_12vuuhj",
+      "key": "comentario_responsable"
+    }
+  ],
+  "type": "default",
+  "id": "form-escalado",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.10.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.54.0"
+  },
+  "schemaVersion": 19
+}
